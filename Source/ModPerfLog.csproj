@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>netstandard2.1</TargetFramework><AssemblyName>ModPerformanceLogger</AssemblyName><RootNamespace>ModPerfLog</RootNamespace><LangVersion>9.0</LangVersion><Nullable>disable</Nullable><DebugType>none</DebugType><Optimize>true</Optimize><EnableDefaultCompileItems>false</EnableDefaultCompileItems><Version>1.1.0</Version><AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath><ProduceReferenceAssembly>false</ProduceReferenceAssembly><IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion></PropertyGroup>
+  <ItemGroup><Compile Include="src/*.cs" /></ItemGroup>
+  <ItemGroup>
+    <Reference Include="$(RefsDir)/0Harmony.dll" Private="false" /><Reference Include="$(RefsDir)/BepInEx.dll" Private="false" />
+    <Reference Include="$(RefsDir)/UnityEngine.CoreModule.dll" Private="false" /><Reference Include="$(RefsDir)/UnityEngine.PhysicsModule.dll" Private="false" /><Reference Include="$(RefsDir)/UnityEngine.IMGUIModule.dll" Private="false" /><Reference Include="$(RefsDir)/UnityEngine.dll" Private="false" />
+  </ItemGroup>
+</Project>

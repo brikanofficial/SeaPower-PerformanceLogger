@@ -1,0 +1,8 @@
+using System; using System.Runtime.InteropServices; using System.IO;
+static class P { const string M="mono";
+ [DllImport(M)] static extern void mono_set_dirs(string a,string c); [DllImport(M)] static extern void mono_set_assemblies_path(string p); [DllImport(M)] static extern void mono_config_parse(string f);
+ [DllImport(M)] static extern IntPtr mono_jit_init_version(string n,string v); [DllImport(M)] static extern IntPtr mono_domain_assembly_open(IntPtr d,string n); [DllImport(M)] static extern int mono_jit_exec(IntPtr d,IntPtr a,int c,string[] v); [DllImport(M)] static extern IntPtr mono_thread_current(); [DllImport(M)] static extern void mono_thread_set_main(IntPtr t); [DllImport(M)] static extern void mono_domain_set_config(IntPtr d,string b,string c);
+ static int Main(string[] a){ var g=Environment.GetEnvironmentVariable("SEAPOWER_GAME")??@"D:\SteamLibrary\steamapps\common\Sea Power"; NativeLibrary.SetDllImportResolver(typeof(P).Assembly,(n,_,_)=>NativeLibrary.Load(g+@"\MonoBleedingEdge\EmbedRuntime\mono-2.0-bdwgc.dll"));
+  var man=g+@"\Sea Power_Data\Managed"; mono_set_dirs(man,g+@"\MonoBleedingEdge\etc"); mono_set_assemblies_path(man+";"+g+@"\BepInEx\core;"+Path.GetDirectoryName(Path.GetFullPath(a[0]))); mono_config_parse(null);
+  var d=mono_jit_init_version("test","v4.0.30319"); mono_thread_set_main(mono_thread_current()); mono_domain_set_config(d,Path.GetDirectoryName(Path.GetFullPath(a[0])),"none.config"); var asm=mono_domain_assembly_open(d,Path.GetFullPath(a[0])); if(asm==IntPtr.Zero){Console.WriteLine("open failed");return 9;}
+  var r=mono_jit_exec(d,asm,a.Length,a); Console.Out.Flush(); return r; } }
