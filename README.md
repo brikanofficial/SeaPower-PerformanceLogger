@@ -7,8 +7,6 @@ It times the code of every running mod, the game's own physics and update method
 writes down who used the time. It changes nothing in the game or in other mods. It is meant for finding the cause of
 lag: switch it off or delete it afterwards.
 
-Current version: **1.1.0**. Its tests pass outside the game, but it has not been used in a real mission yet. Version 1.0.0 has been.
-
 ## Install and measure
 
 You need Sea Power with BepInEx and [R.A.T.S. Keel](https://steamcommunity.com/sharedfiles/filedetails/?id=3835527459), which starts the logger.
