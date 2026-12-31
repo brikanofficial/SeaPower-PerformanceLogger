@@ -8,7 +8,7 @@ Copyright (c) 2026 brikanofficial
 
 | What | License | Text |
 |---|---|---|
-| Code: all source code and scripts (`*.cs`, `*.csproj`, `*.ps1`), wherever they are in the repository, and the DLL built from it | PolyForm Noncommercial License 1.0.0 | [LICENSES/PolyForm-Noncommercial-1.0.0.md](LICENSES/PolyForm-Noncommercial-1.0.0.md) |
+| Code: all source code and scripts (`*.cs`, `*.csproj`, `*.ps1`, `*.py`), wherever they are in the repository, and the DLL built from it | PolyForm Noncommercial License 1.0.0 | [LICENSES/PolyForm-Noncommercial-1.0.0.md](LICENSES/PolyForm-Noncommercial-1.0.0.md) |
 | Everything else: the mod's config file and the documentation | Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) | [LICENSES/CC-BY-NC-4.0.txt](LICENSES/CC-BY-NC-4.0.txt) |
 
 Required Notice: Copyright (c) 2026 brikanofficial (https://github.com/brikanofficial/SeaPower-PerformanceLogger)
@@ -19,5 +19,6 @@ When you share Mod Performance Logger or something made from it, keep this file 
 ## What these licenses do not cover
 
 - Sea Power itself, its files and its names. They belong to the game's makers.
+- Packages the build downloads (Mono.Cecil). They come under their own licenses.
 - Other mods, BepInEx, Harmony and Unity. The logger uses them from your own installation, and this repository contains
   none of their files.

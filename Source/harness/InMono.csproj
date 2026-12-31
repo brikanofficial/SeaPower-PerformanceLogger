@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net472</TargetFramework><LangVersion>9.0</LangVersion><Optimize>true</Optimize><EnableDefaultCompileItems>false</EnableDefaultCompileItems><NoWarn>MSB3277;CS1701;CS1702</NoWarn></PropertyGroup>
+<ItemGroup><Compile Include="InMono.cs"/></ItemGroup>
+<ItemGroup><Reference Include="$(PerfOut)/bin/ModPerformanceLogger.dll"/><Reference Include="$(RefsDir)/0Harmony.dll" Private="false"/><Reference Include="$(RefsDir)/BepInEx.dll" Private="false"/><Reference Include="$(RefsDir)/UnityEngine.CoreModule.dll" Private="false"/><Reference Include="netstandard"/></ItemGroup></Project>
